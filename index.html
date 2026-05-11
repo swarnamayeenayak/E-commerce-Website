@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KitKat — Have a Break</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-logo">Nestlé</div>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Products</a></li>
+    <li><a href="#">Offers</a></li>
+    <li><a href="#">About</a></li>
+  </ul>
+
+  <button class="nav-cart">🛒 Cart (0)</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="hero-text">
+    <span class="hero-eyebrow">⭐ Nestle Bestseller</span>
+
+    <h1 class="hero-title">
+      Have a<br/>
+      <span>Break,</span><br/>
+      Have a KitKat.
+    </h1>
+
+    <p class="hero-sub">
+      India's most loved chocolate wafer bar — crispy layers of light wafer wrapped in smooth Nestlé milk chocolate. Break off a piece, savour every bite.
+    </p>
+
+    <div class="hero-price-row">
+      <span class="hero-price">₹50</span>
+      <span class="hero-price-old">₹60</span>
+      <span class="hero-badge">17% OFF</span>
+    </div>
+
+    <div class="qty-row">
+      <span class="qty-label">Quantity</span>
+
+      <div class="qty-ctrl">
+        <button class="qty-btn" onclick="changeQty(-1)">−</button>
+
+        <span class="qty-num" id="qty">1</span>
+
+        <button class="qty-btn" onclick="changeQty(1)">+</button>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn-primary" onclick="addToCart()">
+        Add to Cart 🛒
+      </button>
+
+      <button class="btn-secondary" onclick="buyNow()">
+        Buy Now →
+      </button>
+    </div>
+  </div>
+
+  <!-- HERO VISUAL -->
+  <div class="hero-visual">
+
+    <div class="float-badge b1">
+      <span class="badge-dot"></span>
+      Premium Chocolate
+    </div>
+
+    <div class="float-badge b2">
+      ⭐ 4.8 / 5 Rating
+    </div>
+
+    <div class="float-badge b3">
+      🚚 Free Delivery
+    </div>
+
+    <div class="product-card-visual">
+
+      <div class="kitkat-logo-big">KitKat</div>
+
+      <div class="kitkat-bar">
+        <div class="bar-piece"></div>
+        <div class="bar-piece"></div>
+        <div class="bar-piece"></div>
+        <div class="bar-piece"></div>
+      </div>
+
+      <div class="kitkat-tagline-card">
+        Have a Break
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+
+  <h2 class="features-title">
+    Why Everyone Loves KitKat
+  </h2>
+
+  <div class="features-grid">
+
+    <div class="feature-card">
+      <div class="feature-icon">🍫</div>
+
+      <div class="feature-title">
+        Real Milk Chocolate
+      </div>
+
+      <div class="feature-desc">
+        Made with Nestlé's premium milk chocolate coating for a rich, creamy taste in every bite.
+      </div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-icon">🥐</div>
+
+      <div class="feature-title">
+        Crispy Wafer Layers
+      </div>
+
+      <div class="feature-desc">
+        Light, airy wafer layers give that satisfying snap and crunch that makes KitKat iconic.
+      </div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-icon">🎁</div>
+
+      <div class="feature-title">
+        Perfect Gift Size
+      </div>
+
+      <div class="feature-desc">
+        Individually wrapped fingers make sharing easy — perfect for gifting, snacking, or a quick break.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VARIANTS -->
+<section class="variants">
+
+  <h2 class="variants-title">
+    Choose Your Flavour
+  </h2>
+
+  <div class="variants-grid">
+
+    <div class="variant-card active" onclick="selectVariant(this, '₹50')">
+      <div class="variant-emoji">🍫</div>
+      <div class="variant-name">Original Milk Chocolate</div>
+      <div class="variant-price">₹50</div>
+    </div>
+
+    <div class="variant-card" onclick="selectVariant(this, '₹55')">
+      <div class="variant-emoji">🍦</div>
+      <div class="variant-name">White Chocolate</div>
+      <div class="variant-price">₹55</div>
+    </div>
+
+    <div class="variant-card" onclick="selectVariant(this, '₹55')">
+      <div class="variant-emoji">🌰</div>
+      <div class="variant-name">Hazelnut Chocolate</div>
+      <div class="variant-price">₹55</div>
+    </div>
+
+    <div class="variant-card" onclick="selectVariant(this, '₹60')">
+      <div class="variant-emoji">🍓</div>
+      <div class="variant-name">Strawberry</div>
+      <div class="variant-price">₹60</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>
+    ©️ 2026 <span>Nestlé India</span>. All rights reserved. |
+    Built with ❤️ by Swarnamayee Nayak
+  </p>
+</footer>
+
+<div class="toast" id="toast">
+  ✅ Added to cart!
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
